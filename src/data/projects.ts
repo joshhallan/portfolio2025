@@ -4,7 +4,7 @@ export const PROJECTS_DATA = [
     name: "FJ-Elements",
     title: "A Scalable, Atomic UI Library",
     category: "Design System / Architecture",
-    status: "WIP",
+    status: "V1",
     description:
       "A decoupled React component library built to eliminate 'utility class soup' and provide a consistent, high-performance UI engine for a multi-app ecosystem.",
     fullDescription:
@@ -57,7 +57,7 @@ export const PROJECTS_DATA = [
       "An application to create a meal plan and menu and transfer the ingredients into a shopping list",
     fullDescription:
       "I created this application to help my family plan the meals that we would have having throughout the week. This allows to carefully plan and budget for what we need and what we would like. It allows you to transfer the menu into a shopping list to that you can get all of the ingredients needed for the different meals.",
-    tech: ["NextJS", "Tailwind", "AWS"],
+    tech: ["NextJS", "Tailwind"],
     image: "/images/projects/shopping-list.jpg",
     link: "",
     githubUrl: "https://github.com/joshhallan/shopping-list",
